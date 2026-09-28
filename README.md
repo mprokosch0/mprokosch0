@@ -1,7 +1,7 @@
 Readme · MD
 # Maxime Prokosch
  
-Currently studying at 42, aiming to specialize myself in low-level development with a focus on game engine programming.
+Currently studying at 42, aiming to specialize myself in low-level development
 <br>
 <br>
 [![42 Paris](https://img.shields.io/badge/42_Paris-000000?style=for-the-badge&logo=42&logoColor=white)](https://42.fr/)
