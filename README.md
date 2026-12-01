@@ -73,7 +73,7 @@ Currently studying at 42, aiming to specialize myself in low-level development
 | Project | Description |
 |---------|--------------|
 | [linear-regression](https://github.com/mprokosch0/linear-regression) | A linear regression algo with a gradient descent |
-| [Learn2Slither](https://github.com/mprokosch0/Learn2Slither) | A reinforcement-learning project that learn to play Snake |
+| [Learn2Slither](https://github.com/mprokosch0/Learn2Slither) | A reinforcement-learning project that learns to play Snake |
  
 ### Collaborative
  
